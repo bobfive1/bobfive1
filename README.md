@@ -30,6 +30,7 @@ I enjoy working close to the core of a product: data modeling, service architect
 
 **Databases**  
 
+![SQL SERVER](https://camo.githubusercontent.com/f5a5caa9699a595a476b2dc5439ff23ba897c356a60c8be1253f708ca0121b79/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f53514c5f5365727665722d4343323932373f7374796c653d666f722d7468652d6261646765266c6f676f3d6d6963726f736f667473716c736572766572266c6f676f436f6c6f723d7768697465)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
@@ -45,7 +46,6 @@ I enjoy working close to the core of a product: data modeling, service architect
 **Cloud & Messaging**  
 
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 
 **Testing & Quality**  
