@@ -1,4 +1,4 @@
-# Hi, I'm Tawat Saensurin (Call me Bobby)
+# Hi, I'm Tawat Saensurin
 
 Backend Software Engineer focused on building reliable APIs, scalable services, and maintainable systems.
 
