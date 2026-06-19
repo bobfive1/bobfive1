@@ -61,7 +61,7 @@ A production-ready backend starter with authentication, validation, database mig
 
 - Tech: Go, Sql Server, MongoDB, PostgreSQL, Docker
 - Highlights: JWT auth, role-based access control, structured logging, OpenAPI documentation
-- Repository: https://github.com/bobfive1/customer-crud-api
+- Repository: https://github.com/bobfive1/oauth2-oidc-api
 
 ## Engineering Values
 
